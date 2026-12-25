@@ -3,7 +3,7 @@
 
 ## 関連タスク
 <!-- 関連する Issue やチケットのリンクを貼る。
-Issue の場合は、「Close #<IssueNumber>」と書く -->
+マージしたときに閉じる Issue は「Close #<IssueNumber>」、関連するだけの Issue は「#<IssueNumber>」と書く -->
 
 ## 変更箇所
 <!-- この PR で変更された箇所 -->
